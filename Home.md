@@ -1,6 +1,6 @@
 Control the ball to break some bricks !!!!
 
-**Control: **
+# **Control: **
 
 left : q 
 
