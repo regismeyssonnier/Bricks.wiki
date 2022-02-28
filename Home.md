@@ -1,6 +1,6 @@
 Control the ball to break some bricks !!!!
 
-Control: 
+**Control: **
 left : q 
 
 right: d 
@@ -9,7 +9,7 @@ space: start the game
 
 r : restart the game
 
-Difficulty speed: 
+**Difficulty speed: **
 
 1(touchpad): easy 
 
