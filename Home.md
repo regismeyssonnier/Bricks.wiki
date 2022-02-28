@@ -17,3 +17,6 @@ r : restart the game
 2 : medium 
 
 3 : hard
+
+Made with babylon.js 
+Copy the function createScene int the playground babylon.js or in your code !!!
