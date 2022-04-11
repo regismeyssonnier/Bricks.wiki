@@ -1,22 +1,22 @@
 Control the ball to break some bricks !!!!
 
-# **Control: **
+## Control: 
 
-left : q 
+    left : q 
 
-right: d 
+    right: d 
 
-space: start the game 
+    space: start the game 
 
-r : restart the game
+    r : restart the game
 
-**Difficulty speed: **
+## Difficulty speed:
 
-1(touchpad): easy 
+    1(touchpad): easy 
 
-2 : medium 
+    2 : medium 
 
-3 : hard
+    3 : hard
 
 Made with babylon.js 
 
