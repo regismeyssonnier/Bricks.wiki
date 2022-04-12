@@ -1,25 +1,27 @@
+# Bricks
+
+## 1. game 🎮
+
 Control the ball to break some bricks !!!!
 
-## Control: 
+## 2. Control: 🎮
+    left : q
+    right: d
+    space: start the game
+    r    : restart the game
 
-    left : q 
+    Difficulty speed:
+    1(touchpad): easy
+    2          : medium
+    3          : hard
 
-    right: d 
 
-    space: start the game 
+## 3. Installation 
 
-    r : restart the game
+Made with **babylon.js**
 
-## Difficulty speed:
+Copy the ***function createScene*** in the ***playground*** **babylon.js** or in your code !!!
 
-    1(touchpad): easy 
+**Playground url :** https://playground.babylonjs.com/
 
-    2 : medium 
-
-    3 : hard
-
-Made with babylon.js 
-
-Copy the function createScene int the playground babylon.js or in your code !!!
-
-https://playground.babylonjs.com/
+![bricks](https://github.com/regismeyssonnier/Bricks/blob/main/bricks.jpg)
